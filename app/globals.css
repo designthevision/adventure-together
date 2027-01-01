@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f6efe4;
+  --paper-2: #fffaf2;
+  --ink: #2b241c;
+  --muted: #6f6458;
+  --line: #e4d7c5;
+  --teal: #1f5c56;
+  --teal-dark: #164640;
+  --clay: #c46b4a;
+  --gold: #e2b15a;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-teal: var(--teal);
+  --color-teal-dark: var(--teal-dark);
+  --color-clay: var(--clay);
+  --color-gold: var(--gold);
+  --font-sans: var(--font-nunito);
+  --font-display: var(--font-fraunces);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, #fff8ec 0%, var(--paper) 42%, #efe3d1 100%);
+  color: var(--ink);
+  font-family: var(--font-nunito), "Trebuchet MS", sans-serif;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
